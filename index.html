@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>TechFest 2026 | College Event</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+
+<body class="bg-gray-100 text-gray-800">
+
+<!-- ================= NAVBAR ================= -->
+<nav class="bg-white shadow-md fixed w-full z-10">
+  <div class="max-w-6xl mx-auto px-4 py-3 flex justify-between items-center">
+    <h1 class="text-2xl font-bold text-indigo-600">TechFest 2026</h1>
+
+    <!-- Desktop Menu -->
+    <ul class="hidden md:flex space-x-6 font-medium">
+      <li><a href="#about" class="hover:text-indigo-600">About</a></li>
+      <li><a href="#schedule" class="hover:text-indigo-600">Schedule</a></li>
+      <li><a href="#highlights" class="hover:text-indigo-600">Highlights</a></li>
+      <li><a href="#faq" class="hover:text-indigo-600">FAQ</a></li>
+      <li><a href="#register" class="hover:text-indigo-600">Register</a></li>
+    </ul>
+
+    <!-- Mobile Button -->
+    <button onclick="toggleMenu()" class="md:hidden text-2xl">☰</button>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="hidden md:hidden bg-white px-4 pb-4">
+    <a href="#about" class="block py-2">About</a>
+    <a href="#schedule" class="block py-2">Schedule</a>
+    <a href="#highlights" class="block py-2">Highlights</a>
+    <a href="#faq" class="block py-2">FAQ</a>
+    <a href="#register" class="block py-2">Register</a>
+  </div>
+</nav>
+
+<!-- ================= HERO ================= -->
+<section class="h-screen flex items-center justify-center bg-gradient-to-r from-indigo-600 to-purple-600 text-white text-center px-4">
+  <div>
+    <h2 class="text-5xl font-bold mb-4">Annual TechFest 2026</h2>
+    <p class="text-xl mb-4">Innovate • Code • Compete</p>
+    <p class="mb-6">📍 Silver oak university | 📅 15 March 2026</p>
+
+    <!-- Countdown -->
+    <div id="countdown" class="text-lg font-semibold mb-6"></div>
+
+    <a href="#register" class="bg-white text-indigo-600 px-8 py-3 rounded-lg font-semibold hover:bg-gray-200">
+      Register Now
+    </a>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about" class="py-16">
+  <div class="max-w-5xl mx-auto px-6 text-center">
+    <h2 class="text-3xl font-bold mb-6">About the Event</h2>
+    <p class="text-gray-600">
+      TechFest 2026 is a technical extravaganza that encourages students to showcase
+      innovation, teamwork, and problem-solving skills through competitions and workshops.
+    </p>
+  </div>
+</section>
+
+<!-- ================= SCHEDULE ================= -->
+<section id="schedule" class="bg-white py-16">
+  <div class="max-w-6xl mx-auto px-6">
+    <h2 class="text-3xl font-bold text-center mb-10">Event Schedule</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-gray-100 p-6 rounded shadow text-center">
+        <h3 class="font-bold text-xl mb-2">Morning</h3>
+        <p>Inauguration</p>
+        <p>Coding Contest</p>
+      </div>
+      <div class="bg-gray-100 p-6 rounded shadow text-center">
+        <h3 class="font-bold text-xl mb-2">Afternoon</h3>
+        <p>Workshops</p>
+        <p>Project Expo</p>
+      </div>
+      <div class="bg-gray-100 p-6 rounded shadow text-center">
+        <h3 class="font-bold text-xl mb-2">Evening</h3>
+        <p>Quiz</p>
+        <p>Prize Distribution</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= HIGHLIGHTS ================= -->
+<section id="highlights" class="py-16">
+  <div class="max-w-6xl mx-auto px-6">
+    <h2 class="text-3xl font-bold text-center mb-10">Highlights</h2>
+    <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-6 text-center">
+      <div class="bg-white p-5 rounded shadow">💻 Coding</div>
+      <div class="bg-white p-5 rounded shadow">🎤 Speakers</div>
+      <div class="bg-white p-5 rounded shadow">🏆 Prizes</div>
+      <div class="bg-white p-5 rounded shadow">🤝 Networking</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section id="faq" class="bg-white py-16">
+  <div class="max-w-4xl mx-auto px-6">
+    <h2 class="text-3xl font-bold text-center mb-8">FAQs</h2>
+
+    <details class="mb-4 bg-gray-100 p-4 rounded">
+      <summary class="font-semibold cursor-pointer">Who can participate?</summary>
+      <p class="mt-2 text-gray-600">All college students are eligible.</p>
+    </details>
+
+    <details class="mb-4 bg-gray-100 p-4 rounded">
+      <summary class="font-semibold cursor-pointer">Is there any registration fee?</summary>
+      <p class="mt-2 text-gray-600">No, participation is free.</p>
+    </details>
+
+    <details class="bg-gray-100 p-4 rounded">
+      <summary class="font-semibold cursor-pointer">Will certificates be provided?</summary>
+      <p class="mt-2 text-gray-600">Yes, certificates will be given.</p>
+    </details>
+  </div>
+</section>
+
+<!-- ================= REGISTRATION FORM ================= -->
+<section id="register" class="bg-indigo-600 text-white py-16">
+  <div class="max-w-lg mx-auto px-6">
+    <h2 class="text-3xl font-bold text-center mb-6">Register Now</h2>
+
+    <form class="bg-white text-gray-800 p-6 rounded shadow space-y-4">
+      <input type="text" placeholder="Full Name" required class="w-full p-2 border rounded">
+      <input type="email" placeholder="Email" required class="w-full p-2 border rounded">
+      <input type="text" placeholder="College Name" required class="w-full p-2 border rounded">
+      <button class="w-full bg-indigo-600 text-white py-2 rounded hover:bg-indigo-700">
+        Submit
+      </button>
+    </form>
+  </div>
+</section>
+
+<!-- ================= BACK TO TOP ================= -->
+<button onclick="scrollToTop()" id="topBtn"
+  class="hidden fixed bottom-6 right-6 bg-indigo-600 text-white px-4 py-2 rounded-full shadow">
+  ↑
+</button>
+
+<!-- ================= FOOTER ================= -->
+<footer class="bg-gray-900 text-gray-400 text-center py-4">
+  <p>© 2026 TechFest | ABC Engineering College</p>
+</footer>
+
+<!-- ================= JAVASCRIPT ================= -->
+<script>
+  function toggleMenu() {
+    document.getElementById("mobileMenu").classList.toggle("hidden");
+  }
+
+  // Countdown Timer
+  const eventDate = new Date("March 15, 2026 09:00:00").getTime();
+  setInterval(() => {
+    const now = new Date().getTime();
+    const diff = eventDate - now;
+
+    if (diff > 0) {
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      document.getElementById("countdown").innerText =
+        `⏳ ${days} Days ${hours} Hours Left`;
+    }
+  }, 1000);
+
+  // Back to Top Button
+  window.onscroll = () => {
+    document.getElementById("topBtn").classList.toggle(
+      "hidden",
+      window.scrollY < 300
+    );
+  };
+
+  function scrollToTop() {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+</script>
+
+</body>
+</html>
